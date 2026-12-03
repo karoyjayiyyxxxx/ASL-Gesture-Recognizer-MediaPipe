@@ -27,3 +27,7 @@ test_mediapipe.py
 create_gif.py
 test.py
 test.ipynb
+
+# Visual Studio
+.vs/
+*.pyproj.user
